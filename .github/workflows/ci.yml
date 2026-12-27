@@ -5,7 +5,7 @@ name: CI
 
 on:
   push:
-    branches: [main]
+    branches: [verify-issue-3-postgresql]
   pull_request:
 
 permissions:
